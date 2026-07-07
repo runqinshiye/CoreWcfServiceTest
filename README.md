@@ -1,0 +1,2 @@
+# CoreWcfServiceTest
+CoreWcfService测试用例
