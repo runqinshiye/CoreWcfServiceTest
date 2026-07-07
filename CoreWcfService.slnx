@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/解决方案项/">
+    <File Path="CoreWcf编程说明.txt" />
+  </Folder>
+  <Project Path="Common/Common.csproj" Id="1e6277c2-390e-40d8-af9a-b45de49ce3a1" />
+  <Project Path="CommonDbHelper/CommonDbHelper.csproj" Id="416cb426-dcff-430e-b19d-606c61c83746" />
+  <Project Path="CoreWcfService/CoreWcfService.csproj">
+    <BuildDependency Project="HttpClientTest/HttpClientTest.csproj" />
+    <BuildDependency Project="TcpClientTest/TcpClientTest.csproj" />
+  </Project>
+  <Project Path="HttpClientTest/HttpClientTest.csproj" />
+  <Project Path="TcpClientTest/TcpClientTest.csproj" />
+  <Project Path="WindowsFormsAppTest/WindowsFormsAppTest.csproj" Id="756fce40-eb65-4ea0-8eb9-6dfc67ea7821" />
+  <Project Path="WinFormsAppTest/WinFormsAppTest.csproj" Id="26a36668-8a78-4806-9e65-e2e0cddd329c" />
+</Solution>

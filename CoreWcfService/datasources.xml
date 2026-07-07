@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<DataSources>
+	<DataSource>
+		<Name>DefaultDB</Name>
+		<ProviderName>MySqlConnector</ProviderName>
+		<ConnectionString>Server=127.0.0.1;Port=3308;User ID=root;Password=123;Database=test;Allow User Variables=true</ConnectionString>
+		<MemoNote>默认数据库</MemoNote>
+	</DataSource>
+</DataSources>

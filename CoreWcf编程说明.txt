@@ -1,0 +1,27 @@
+https://mp.weixin.qq.com/s/z4z0SZLEv9bgs4qyqQJBXg
+
+CoreWCF服务端NuGet包：
+    <ItemGroup>
+        <PackageReference Include="CoreWCF.ConfigurationManager" Version="1.9.1" />
+        <PackageReference Include="CoreWCF.Http" Version="1.9.1" />
+        <PackageReference Include="CoreWCF.NetTcp" Version="1.9.1" />
+        <PackageReference Include="CoreWCF.Primitives" Version="1.9.1" />
+    </ItemGroup>
+===================================================================================================
+.Net6.0及以上版本的客户端NuGet包：
+    <ItemGroup>
+        <PackageReference Include="System.ServiceModel.Http" Version="10.0.652802" />
+        <PackageReference Include="System.ServiceModel.NetTcp" Version="10.0.652802" />
+    </ItemGroup>
+===================================================================================================
+.NetFramework4.6.2及以上版本客户端NuGet包：
+    <packages>
+        <package id="System.ServiceModel.Http" version="10.0.652802" targetFramework="net472" />
+        <package id="System.ServiceModel.NetTcp" version="10.0.652802" targetFramework="net472" />
+        <package id="System.ServiceModel.Primitives" version="10.0.652802" targetFramework="net472" />
+    </packages>
+===================================================================================================
+客户端不要引用CoreWCF.Http、CoreWCF.NetTcp、CoreWCF.Primitives、CoreWCF.ConfigurationManager等NuGet包，否则会报错。
+.Net6.0及以上版本的客户端客只需要引用System.ServiceModel.Http、System.ServiceModel.NetTcp等NuGet包即可。
+.NetFramework4.6.2及以上版本客户端只需要引用System.ServiceModel.Http、System.ServiceModel.NetTcp、System.ServiceModel.Primitives等NuGet包即可。
+但是客户端不可引用非NuGet的System.ServiceModel.dll，否则会报错。
